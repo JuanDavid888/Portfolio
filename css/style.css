@@ -30,3 +30,98 @@ html{
 body{
     margin:0;background:var(--bg);color:var(--text);line-height:1.6
 }
+
+/* Contenedor principal */
+.wrap{
+    max-width:1000px;
+    margin:0 auto;
+    padding:0 1rem
+}
+
+/* Enlace para saltar al contenido */
+
+.skip{
+    position:absolute;
+    left:-999px;
+    top:8px;
+    background:var(--accent);
+    color:#fff;
+    padding:.5rem .75rem;
+    border-radius:6px
+}
+
+.skip:focus{left:8px}
+
+/* Encabezado (Header) */
+.site-header{
+    backdrop-filter: blur(6px);
+    position:sticky;
+    top:0;
+    z-index:40;
+    background:color-mix(in oklab,var(--bg),transparent 10%);
+    border-bottom:1px solid rgba(0,0,0,0.04)
+}
+.site-header .wrap{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:1rem 0
+}
+
+.brand{
+    display:flex;
+    align-items:center;
+    gap:.9rem
+}
+.avatar{
+    width:56px;
+    height:56px;
+    border-radius:12px;
+    object-fit:cover;
+    border:2px solid rgba(0,0,0,0.06)
+}
+
+.name{font-weight:700}
+
+.role{
+    color:var(--muted);
+    font-size:.9rem
+}
+
+/* Navegación (Nav) */
+.nav{
+    display:flex;
+    align-items:center;
+    gap:1rem
+}
+.nav-links{
+    display:flex;
+    gap:.75rem;
+    list-style:none;
+    margin:0;
+    padding:0
+}
+.nav-links a{
+    color:var(--muted);
+    text-decoration:none;
+    padding:.45rem .6rem;
+    border-radius:8px
+}
+.nav-links a:hover{
+    background:var(--card);
+    color:var(--text)
+}
+
+.menu-btn{
+    display:none;
+    background:none;
+    border:none;
+    font-size:1.2rem;
+    cursor:pointer
+}
+.theme-btn{
+    background:none;
+    border:none;
+    font-size:1.1rem;
+    cursor:pointer
+}
