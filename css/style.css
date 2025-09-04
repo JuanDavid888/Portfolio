@@ -237,6 +237,7 @@ body{
 
 .site-footer small{color:var(--muted)}
 
+
 /* Footer */
 .site-footer {
     background-color: #434040;
@@ -274,4 +275,24 @@ body{
 .site-footer .social a:hover,
 .site-footer .social a:focus {
   color: #4fc3f7; /* Azul claro al pasar el mouse */
+}
+
+/* Responsive */
+@media (min-width: 600px) {
+    .site-footer .wrap {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
+
+/* responsive */
+@media (max-width:900px){
+    .hero-inner{grid-template-columns:1fr;gap:1.25rem}
+    .hero-img{order:-1}
+    .avatar{width:48px;height:48px}
+}
+@media (max-width:640px){
+    .nav-links{display:none;position:absolute;right:1rem;top:70px;background:var(--bg);padding:1rem;border-radius:8px;box-shadow:0 10px 30px rgba(2,6,23,0.08)}
+    .nav-links.show{display:flex;flex-direction:column;gap:.5rem}
+    .menu-btn{display:block}
 }
