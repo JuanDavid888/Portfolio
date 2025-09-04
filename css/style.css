@@ -148,3 +148,65 @@ body{
     border-radius:14px;
     box-shadow:0 10px 30px rgba(2,6,23,0.12)
 }
+
+/* Botones de llamada a la acción (CTA) */
+.cta-row{
+    margin-top:2.5rem;
+    display:flex;
+    gap:.75rem
+}
+.btn{
+    background:linear-gradient(135deg,var(--accent),var(--accent-2));
+    color:#fff;
+    padding:.6rem .9rem;
+    border-radius:10px;
+    text-decoration:none;
+    display:inline-block;
+    box-shadow:0 6px 18px rgba(37,99,235,0.15);
+    transition:transform .18s ease,box-shadow .18s ease
+}
+.btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 18px 40px rgba(37,99,235,0.12)
+}
+.btn.ghost{
+    background:transparent;
+    color:var(--accent);
+    border:1px solid rgba(37,99,235,0.12)
+}
+
+/* Secciones generales (Proyectos, Habilidades, etc.) */
+.section{
+    padding:2.25rem 0;
+    border-top:1px solid rgba(0,0,0,0.03)
+}
+.muted{
+    color:var(--muted);
+    margin-top:-0.25rem
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:1rem;
+    margin-top:1rem
+}
+.card{
+    background:var(--card);
+    padding:1rem;
+    border-radius:12px;
+    box-shadow:0 8px 24px rgba(2,6,23,0.06);
+    transition:transform .18s ease,box-shadow .18s ease
+}
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 28px 60px rgba(2,6,23,0.08)
+}
+.card h3{
+    margin:0 0 .5rem
+}
+.link{
+    color:var(--accent);
+    text-decoration:none;
+    font-weight:600
+}
