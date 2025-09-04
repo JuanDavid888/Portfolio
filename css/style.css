@@ -237,6 +237,14 @@ body{
 
 .site-footer small{color:var(--muted)}
 
+/* Animaciones de entrada */
+.reveal{
+    opacity:0;
+    transform:translateY(10px);
+    transition:opacity .6s ease,transform .6s ease
+}
+
+.reveal.visible{opacity:1;transform:none}
 
 /* Footer */
 .site-footer {
